@@ -2,7 +2,7 @@
     <div class="" style = "height:50px;"></div>
     <div class="row mb-3">
         <p class="fw-bold fs-2 text-start">ยินดีต้อนรับคุณ<?= $adfetch->fname_user ?>  <?= $adfetch->lname_user ?></p>
-        <div class="mt-3 mb-4">
+        <div class="mt-2 mb-4">
             <?php include_once('./component/carousel.php') ?>
         </div>
         <p class="fw-bold fs-4 text-center">รายละเอียดเว็ปไซค์</p>
@@ -39,7 +39,7 @@
                         <div class="card-body">
                             <div class="card-title h5">จำนวนผู้ส่งอาหารทั้งหมด</div>
                             <?php
-                            $result = $db->select("users","*","WHERE type_user = 3");
+                            $result = $db->select("users","*","WHERE type_user = 2");
                             $user = $result->num_rows;
                             ?>
                             <div class="card-text">มีทั้งหมด <?= $user ?> คน</div>
